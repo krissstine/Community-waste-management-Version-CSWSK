@@ -129,11 +129,12 @@ switch($action) {
         handleUpdateUserRole();
         break;
     case 'home':
-    default:
         showHomePage();
         break;
+    default:
+        handleLogin();  // Changed from showHomePage() to handleLogin()
+        break;
 }
-
 // ============================================
 // ACTION HANDLERS
 // ============================================
